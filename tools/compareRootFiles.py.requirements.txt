@@ -2,5 +2,5 @@ awkward==1.2.2
 coloredlogs==15.0
 humanfriendly==9.1
 numpy==1.20.2
-uproot==4.0.7
+uproot==5.7.5
 verboselogs==1.7
